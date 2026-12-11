@@ -14,7 +14,7 @@ Aplicativo web de controle financeiro pessoal, **já funcional e em uso**.
 - Relatório mensal em PDF
 
 ## 🛠️ Ferramentas
-Figma · Supabase · Netlify
+· Claude · Figma · Supabase · Netlify
 
 ## 📫 Contato
 Instagram: [@albertocsls](https://instagram.com/albertocsls)
